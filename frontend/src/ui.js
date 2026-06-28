@@ -8,13 +8,13 @@ import { useStore } from './store';
 import { useShallow } from 'zustand/react/shallow';
 import { InputNode } from './nodes/inputNode';
 import { LLMNode } from './nodes/llmNode';
-import { OutputNode } from './nodes/outputNode';
 import { TextNode } from './nodes/textNode';
 import { WebSearchNode } from './nodes/webSearchNode';
 import { IfElseNode } from './nodes/ifElseNode';
 import { ConnectionsNode } from './nodes/connectionsNode';
 import { FileConverterNode } from './nodes/fileConverterNode';
 import { DatabaseNode } from './nodes/databaseNode';
+import { OutputNode } from './nodes/outputNode';
 import 'reactflow/dist/style.css';
 
 const gridSize = 20;
@@ -22,13 +22,13 @@ const proOptions = { hideAttribution: true };
 const nodeTypes = {
   customInput: InputNode,
   llm: LLMNode,
-  customOutput: OutputNode,
   text: TextNode,
   webSearch: WebSearchNode,
   ifElse: IfElseNode,
   connections: ConnectionsNode,
   fileConverter: FileConverterNode,
   database: DatabaseNode,
+  customOutput: OutputNode,
 };
 
 const selector = (state) => ({
