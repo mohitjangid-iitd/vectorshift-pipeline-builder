@@ -28,7 +28,12 @@ export const SubmitButton = () => {
             body: JSON.stringify(pipeline)
         })
             .then(response => response.json())
-            .then(data => alert(`Nodes: ${data.num_nodes}, Edges: ${data.num_edges}, Is DAG: ${data.is_dag}`))
+            .then(data => alert(
+                `Pipeline Summary\n\n` +
+                `Nodes: ${data.num_nodes}\n` +
+                `Edges: ${data.num_edges}\n` +
+                `Pipeline Valid: ${data.is_dag ? 'Yes ✅' : 'No ❌'}`
+            ))
             .catch(error => console.error('Error:', error));
     }
 
