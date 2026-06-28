@@ -15,7 +15,7 @@ def has_cycle(graph):
     visited = set()
     rec_stack = set()
 
-    def dfs(node):
+    def dsf(node):
         visited.add(node)
         rec_stack.add(node)
         for i in graph.get(node, []):
@@ -29,7 +29,7 @@ def has_cycle(graph):
     
     for node in graph:
         if node not in visited:
-            if dfs(node):
+            if dsf(node):
                 return True
     
     return False
