@@ -10,7 +10,7 @@ export const SubmitButton = () => {
     const { edges, nodes } = useStore(useShallow(selector));
     const [result, setResult] = useState(null);
 
-    // Auto dismiss after 3 seconds
+    // Auto dismiss after 5 seconds
     useEffect(() => {
         if (result) {
             const timer = setTimeout(() => setResult(null), 5000);
