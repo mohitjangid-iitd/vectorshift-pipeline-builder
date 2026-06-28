@@ -55,3 +55,7 @@ def parse_pipeline(pipeline: dict):
         'num_edges' : len(edges),
         'is_dag' : not has_cycle(graph)
     }
+
+if __name__ == '__main__':
+    import uvicorn
+    uvicorn.run(app, host='127.0.0.1', port=8000)
