@@ -11,7 +11,7 @@ export function BaseNode({ id, title, inputs, outputs, children, extraHandles })
       background: 'white'
     }}>
 
-      <div style={{ background: '#6366f1', color: 'white', padding: '6px 10px' }}>
+      <div style={{ background: '#6366f1', color: 'white', padding: '6px 10px', position: 'relative' }}>
         {title}
       </div>
 
