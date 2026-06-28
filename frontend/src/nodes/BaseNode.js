@@ -1,3 +1,5 @@
+// BaseNode.js
+
 import { Handle, Position } from 'reactflow';
 
 export function BaseNode({ id, title, inputs, outputs, children }) {
