@@ -4,7 +4,7 @@ import { useState } from "react";
 import { BaseNode } from "./BaseNode";
 
 export const DatabaseNode = ({ id, data }) => {
-  const [currAction, setCurrAction] = useState(data?.action || "GET");
+  const [currAction, setCurrAction] = useState(data?.action || "SELECT");
   const [currTable, setCurrTable] = useState(data?.table || "");
 
   const handleActionChange = (e) => {
@@ -24,9 +24,9 @@ export const DatabaseNode = ({ id, data }) => {
       <label>
         Action:
         <select value={currAction} onChange={handleActionChange}>
-          <option value="GET">GET</option>
-          <option value="POST">POST</option>
-          <option value="PUT">PUT</option>
+          <option value="SELECT">SELECT</option>
+          <option value="INSERT">INSERT</option>
+          <option value="UPDATE">UPDATE</option>
           <option value="DELETE">DELETE</option>
         </select>
       </label>

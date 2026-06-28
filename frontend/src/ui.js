@@ -10,7 +10,7 @@ import { InputNode } from './nodes/inputNode';
 import { LLMNode } from './nodes/llmNode';
 import { OutputNode } from './nodes/outputNode';
 import { TextNode } from './nodes/textNode';
-import { WebSearchNode } from './nodes/WebSearchNode';
+import { WebSearchNode } from './nodes/webSearchNode';
 import { IfElseNode } from './nodes/ifElseNode';
 import { ConnectionsNode } from './nodes/connectionsNode';
 import { FileConverterNode } from './nodes/fileConverterNode';
