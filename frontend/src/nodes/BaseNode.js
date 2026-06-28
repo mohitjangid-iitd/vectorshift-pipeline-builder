@@ -2,7 +2,7 @@
 
 import { Handle, Position } from 'reactflow';
 
-export function BaseNode({ id, title, inputs, outputs, children }) {
+export function BaseNode({ id, title, inputs, outputs, children, extraHandles }) {
   return (
     <div style={{
       width: 200,
@@ -11,12 +11,10 @@ export function BaseNode({ id, title, inputs, outputs, children }) {
       background: 'white'
     }}>
 
-      {/* Header */}
       <div style={{ background: '#6366f1', color: 'white', padding: '6px 10px' }}>
         {title}
       </div>
 
-      {/* Fields — jo bhi InputNode pass karega */}
       <div style={{ padding: 10 }}>
         {children}
       </div>
@@ -40,6 +38,8 @@ export function BaseNode({ id, title, inputs, outputs, children }) {
           style={{ top: `${((i + 1) / (outputs.length + 1)) * 100}%` }}
         />
       ))}
+
+      {extraHandles}
 
     </div>
   );
