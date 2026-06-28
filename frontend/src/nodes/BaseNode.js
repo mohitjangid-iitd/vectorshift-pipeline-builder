@@ -5,17 +5,18 @@ import { Handle, Position } from 'reactflow';
 export function BaseNode({ id, title, inputs, outputs, children, extraHandles }) {
   return (
     <div style={{
-      width: 200,
+      minWidth: 50,
       border: '1px solid #ccc',
       borderRadius: 8,
-      background: 'white'
+      background: 'white',
+      position: 'relative'
     }}>
 
-      <div style={{ background: '#6366f1', color: 'white', padding: '6px 10px', position: 'relative' }}>
+      <div style={{ minWidth: 50, background: '#6366f1', color: 'white', padding: '6px 10px', position: 'relative' }}>
         {title}
       </div>
 
-      <div style={{ padding: 10 }}>
+      <div style={{ padding: 10, display: 'flex', flexDirection: 'column', gap: 6 }}>
         {children}
       </div>
 
